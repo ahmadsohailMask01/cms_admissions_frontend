@@ -1,0 +1,301 @@
+/* vpucher print button */
+
+@media print {
+  .print-button {
+    display: none;
+  }
+}
+
+/* Default styles (for desktop) */
+.print-button {
+  margin: 10px;
+  margin-right: 20px;
+  color: white;
+}
+.app-button {
+  background-color: #28166F;
+  margin-right: 20px;
+  color: white;
+}
+
+.grid-container {
+  padding: 14px 27px 10px 16px;
+  margin-right: 16px;
+}
+
+/* Logo and University Name styles */
+.logo-container {
+  color: black;
+}
+
+.logo-container img {
+  width: 80px;
+  margin-right: 5px;
+  padding-left: 3px;
+}
+
+.logo-container .university-name {
+  font-weight: bold;
+  text-align: center;
+  flex: 1;
+}
+
+/* Bank Name and QR Code styles */
+.bank-container {
+  margin: 16px 0;
+  border: 1px solid;
+}
+
+.bank-container .bank-name {
+  font-weight: bold;
+  text-align: center;
+  flex: 1;
+}
+
+.bank-container img {
+  width: 80px;
+  height: auto;
+  margin-left: 16px;
+}
+
+/* Table styles */
+.table-container {
+  border: 1px solid lightgray;
+  border-radius: 0;
+  box-shadow: 0;
+  border: 0;
+}
+
+.voucher-header {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.125rem;
+  padding: 4px !important;
+}
+
+.table-container .table-header {
+  text-align: center;
+  background-color: lightgray;
+  font-weight: bold;
+  padding: 3px;
+}
+
+.table-container .table-cell {
+  padding: 3px;
+}
+.table-container .table-cell2 {
+  border-left: 1px solid lightgray;
+  padding: 3px;
+}
+
+/* Fee Breakdown Table styles */
+.fee-table-container {
+  border-radius: 0;
+  border: 1px solid black !important;
+}
+
+.fee-table-container .fee-cell {
+  font-weight: bold;
+  padding: 3px;
+  border: 1px solid black !important;
+}
+
+.fee-table-container .fee-amount {
+  text-align: center;
+  padding: 3px;
+  border: 1px solid black !important;
+}
+
+.fee-cell .fee-amount {
+  font-size: 12px !important;
+  padding: 3px;
+}
+
+/* Typography styles */
+.voucher-validity-text {
+  margin-top: 16px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.signature-text {
+  margin-bottom: 5px;
+}
+
+.signature-container .sign-officer {
+  text-align: left;
+  padding: 0 3px;
+}
+
+.signature-container .sign-cashier {
+  text-align: right;
+  padding: 0 3px;
+}
+
+.two-cells {
+  padding: 3px;
+  font-size: 12px;
+  border-left: 1px solid black !important;
+  font-weight: bold;
+  text-align: center;
+  border-bottom: 0;
+}
+
+.cash {
+  padding: 0 4px;
+}
+
+/* A4 Landscape Print Specific Styles */
+@media print {
+ 
+  .print-button {
+    display: none;
+  }
+
+  .grid-container {
+    display: flex;
+    flex-wrap: nowrap;  /* Prevent wrapping to ensure all vouchers on one line */
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+
+  .voucher-grid-item {
+    flex: 0 0 24%;  /* Ensure each voucher takes exactly 25% of width with some spacing */
+    max-width: 24%;
+    margin: 0;
+    padding: 0.1cm;
+    box-sizing: border-box;
+    transform: scale(0.98); /* Slight scale down to ensure it fits */
+    transform-origin: top left;
+  }
+
+  /* Font size adjustments for print */
+  .university-name {
+    font-size: 8px;
+  }
+
+  .challanNo {
+    font-size: 8px;
+  }
+  
+  .bank-name {
+    font-size: 8px;
+    padding: 0 5px;
+  }
+
+  .logo-container img {
+    width: 50px;
+    padding: 2px;
+  }
+
+  .logo-container {
+    color: #000000;
+  }
+
+  .bank-container {
+    margin: 8px 0;
+    border: 1px solid;
+  }
+
+  .table-container {
+    margin-top: 3px;
+    border-radius: 0;
+    border-bottom: 0;
+  }
+
+  .fee-table-container {
+    border-radius: 0;
+    border: 1px solid black !important;
+  }
+
+  .fee-cell .fee-amount {
+    font-size: 8px !important;
+  }
+  
+  .table-cell {
+    font-size: 8px;
+    padding: 2px !important;
+  }
+  
+  .table-cell2 {
+    font-size: 8px !important;
+    padding: 2px !important;
+  }
+  
+  .two-cells {
+    border-left: 1px solid black !important;
+    font-weight: bold;
+    font-size: 8px !important;
+    text-align: center;
+  }
+
+  .cash {
+    font-size: 9px;
+    padding: 0 4px;
+  }
+
+  .voucher-validity-text {
+    margin-top: 8px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 9px;
+  }
+
+  .voucher-header {
+    background-color: lightgray !important;
+    text-align: center;
+    font-weight: bold;
+    font-size: 9px;
+    padding: 2px !important;
+  }
+
+  .voucher-header {
+    background-color: lightgray !important;
+    -webkit-print-color-adjust: exact; /* For Safari/Chrome */
+    print-color-adjust: exact; /* For other browsers */
+  }
+
+  .table-header {
+    background-color: lightgray !important;
+  }
+
+  .cashier {
+    font-size: 8px !important;
+  }
+
+  .officer {
+    font-size: 8px !important;
+  }
+
+  .signature-container {
+    font-size: 7px;
+  }
+  
+  /* Ensure background colors print correctly */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+}
+
+/* GetApplication */
+
+.title-text {
+  font-size: 24px !important; 
+  margin: 16px 0 !important;
+  font-weight: bold; 
+  color: #000000;
+}
+
+.custom-style {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-right: calc(var(--bs-gutter-x) * 0.5);
+  padding-left: calc(var(--bs-gutter-x) * 0.5);
+  margin-top: 1rem;  
+  margin-bottom: 0.5rem; 
+}

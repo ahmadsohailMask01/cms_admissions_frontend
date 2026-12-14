@@ -1,0 +1,255 @@
+/* body{
+    background-color: #e6e8ff;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    font-family: roboto,sans-serif;
+    padding: 20px;
+} */
+.logo_img {
+  width: 40%;
+  height: 80%;
+  margin: 0;
+  padding: 0;
+}
+.box {
+  border: black;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 5px;
+  padding: 20px;
+}
+.box-scroll {
+  border: black;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 5px;
+  padding: 20px;
+  height: 600px;
+  overflow-y: scroll;
+}
+/* .card{
+    border: black;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 5px;
+} */
+
+.error-message2 {
+  margin-left: 22px;
+  color: red;
+  font-size: 12px;
+}
+
+.degree-select {
+  width: 90% !important;
+  height: 40px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #dbdbdb !important;
+  margin-left: 20px;
+}
+
+.degree-select .menu .item {
+  color: #acacac !important;
+  padding: 10px !important;
+}
+.degree-select .text {
+  color: #acacac !important;
+}
+
+.center-content {
+  margin-left: 20px !important;
+}
+
+.dialog-content2 {
+  margin-top: 40px;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.admission-fall {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.custom-dropdown1 {
+  width: 240px !important;
+  height: 40px !important;
+  margin-bottom: 10px;
+  border: 1px solid #dbdbdb !important;
+  border-radius: 10px !important;
+}
+
+.sections {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.gender-align {
+  display: flex;
+  align-items: center;
+}
+.radio-label {
+  margin-right: 30px;
+  display: flex;
+  align-items: center;
+}
+.gender-label {
+  margin-right: 20px;
+}
+.radio-space {
+  margin-right: 5px;
+}
+.uplaod-field {
+  width: 100% !important;
+}
+.submit-button {
+  display: "flex";
+  justify-content: "flex-end";
+  margin-top: "20px";
+}
+.upload-align {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.upload-image {
+  max-width: 160px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.stepper {
+  margin: 20px 0;
+}
+.applyfor {
+  margin-left: 12px;
+  font: bold !important;
+}
+.degreefor {
+  font-size: 20px;
+  margin-left: 6px;
+  font-weight: normal;
+}
+
+.btn-secondary {
+  width: 90px;
+  height: 35px;
+  border-radius: 10px;
+  background: #6c757d !important;
+  color: white !important;
+  font-size: 14px !important;
+  font-weight: 400;
+  margin-right: 5px !important;
+  margin-left: 12px !important;
+}
+.btn-secondary:hover {
+  background: #5c636a;
+  color: white;
+}
+.secondary {
+  width: 90px;
+  height: 35px;
+  border-radius: 10px;
+  background: #4570ea !important;
+  color: white !important;
+  font-size: 14px !important;
+  font-weight: 400;
+  margin-right: 5px;
+  border: 1px border #4570ea !important;
+}
+.secondary:hover {
+  background: #4570ea;
+  color: white;
+}
+
+.gatTest {
+  background-color: #5cb85c !important;
+  margin-top: 8px !important;
+}
+.publicTest {
+  background-color: #5cb85c !important;
+  margin-top: 16px !important;
+}
+.BsField {
+  background-color: #337ab7;
+  margin-top: 8px !important;
+}
+.MaField {
+  background-color: #5bc0de;
+  margin-top: 8px !important;
+}
+.MphilField {
+  background-color: #d9534f;
+  margin-top: 8px !important;
+}
+.FaField {
+  background-color: #5bc0de;
+  margin-top: 8px !important;
+}
+.matricField {
+  background-color: #afb4b9;
+  margin-top: 8px !important;
+}
+.EmergencyField {
+  background-color: #337ab7;
+  margin-top: 8px !important;
+}
+.EcatTest {
+  background-color: #5cb85c;
+  margin-top: 8px !important;
+}
+.label-check {
+  margin-left: 5px !important;
+  font-size: 14px;
+}
+.btn-gat {
+  border-radius: 5px;
+  background: #a0a7ae !important;
+  color: white !important;
+  font-size: 14px !important;
+  padding: 5px !important;
+  font-weight: 400;
+  margin-right: 5px;
+  border: 1px border #5c636a !important;
+}
+.btn-gat:hover {
+  background: #5c636a;
+  color: white;
+}
+.note {
+  margin-top: 5px;
+  text-align: center;
+  color: red;
+  font-weight: 500;
+}
+.note2 {
+  padding: 8px 90px 0px 35px !important;
+  color: red;
+
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+
+.form-control-lg {
+  /* width: 100% !important; */
+  height: 40px !important;
+  margin-bottom: 10px;
+  border: 1px solid #dbdbdb;
+  border-radius: 10px !important;
+  padding: 10px 19px;
+  font-size: 14px !important;
+  color: black !important;
+}

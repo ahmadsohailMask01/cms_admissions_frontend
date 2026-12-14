@@ -1,0 +1,32 @@
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    /* height: 100vh; This ensures the card is vertically centered on the screen */
+  }
+
+.card {
+    
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 60%; /* You can adjust the width as needed */
+  }
+  
+  .card-content {
+    text-align: center;
+  }
+
+  .css-1222fx3-MuiDivider-root {
+    margin: 0 !important; 
+    border-bottom: none !important; 
+    height: 0 !important; 
+    background: transparent !important; 
+}
+
+/* Hide the clear icon (cross) in react-datepicker */
+.react-datepicker__input-container .react-datepicker__close-icon {
+  display: none; /* Hide the clear icon */
+}

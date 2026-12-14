@@ -1,0 +1,171 @@
+/* AdmissionLetter.css */
+
+.paper-container {
+  margin: 20px auto;
+  padding: 10px 50px;
+  border-radius: 12px;
+  font-size: 12px !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.header-box {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.applicant {
+  padding-top: 3px;
+}
+.applicant-details {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  max-width: 450px;
+}
+
+.logo {
+  margin-left: 40px;
+}
+
+.letter-title {
+  color: #333;
+  font-weight: bold;
+  text-align: center;
+}
+
+.divider {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.details-box1 {
+  margin-bottom: 6px !important;
+  padding-left: 20px;
+}
+.details-box2 {
+  margin-bottom: 6px !important;
+
+}
+
+.requirements-list {
+  margin-bottom: 20px;
+}
+
+.fee-details {
+  font-weight: bold !important;
+  color: #333;
+}
+
+.signature {
+  font-weight: bold;
+  margin-bottom: 10px !important;
+}
+
+.print-button-container {
+  /* margin-top: 10px; */
+  color: white !important;
+}
+
+@media print {
+  .print-button-container {
+    display: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    /* margin: 20mm; */
+  }
+  .paper-container {
+    margin: 10px auto;
+    padding: 5px 5px;
+    border-radius: 12px;
+  }
+
+  /* Ensure the content doesn't overflow */
+  .admission-letter-paper {
+    /* width: 100%; */
+    /* max-width: 210mm; */
+    /* height: auto; */
+    margin: 0 auto;
+    /* padding: 10px; */
+    box-sizing: border-box;
+  }
+  .para {
+    font-size: 15px !important;
+  }
+
+  .date-uni {
+    margin-bottom: 0px;
+  }
+  .details-box1 {
+    margin-bottom: 5px;
+    padding-left: 20px;
+    font-size: 13px !important;
+  }
+  .notes {
+    font-size: 15px !important;
+  }
+  .signature {
+    font-size: 15px !important;
+  }
+
+  .admission-letter-content {
+    font-family: Arial, sans-serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #333;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  .admission-letter-header,
+  .admission-letter-footer {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .admission-letter-header .logo {
+    max-width: 100px;
+    margin-bottom: 10px;
+  }
+
+  /* Responsive adjustments for content to fit into A4 */
+  .admission-letter-header,
+  .admission-letter-content {
+    display: block;
+    text-align: left;
+  }
+
+  .admission-letter-content h5 {
+    font-size: 14pt;
+  }
+
+  .admission-letter-footer {
+    font-size: 12pt;
+    margin-top: 40px;
+  }
+  .details {
+    font-size: 13px !important;
+  }
+
+  /* Adjust the margins and padding for content to fit */
+  .admission-letter-content p,
+  .admission-letter-content ul {
+    margin-bottom: 15px;
+  }
+
+  /* Ensure buttons are not printed */
+  .admission-letter-content .MuiButton-root {
+    display: none;
+  }
+}

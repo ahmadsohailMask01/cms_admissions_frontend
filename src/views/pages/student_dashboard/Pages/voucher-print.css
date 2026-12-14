@@ -1,0 +1,29 @@
+@media print {
+    body {
+      font-size: 12pt;
+      color: #000;
+      background-color: #fff;
+    }
+    
+    .print-container {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    
+    /* Hide non-printable elements */
+    button, .MuiDialog-root {
+      display: none !important;
+    }
+    
+    /* Ensure proper page breaks */
+    .page-break {
+      page-break-after: always;
+    }
+    
+    /* Adjust card appearance for print */
+    .MuiCard-root {
+      box-shadow: none !important;
+      border: 1px solid #ddd;
+    }
+  }

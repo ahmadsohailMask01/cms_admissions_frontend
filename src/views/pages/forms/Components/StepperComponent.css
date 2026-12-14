@@ -1,0 +1,36 @@
+.stepper {
+    display: flex;
+    align-items: center; /* Ensures vertical alignment of buttons and text */
+  }
+  
+  .flex-row {
+    display: flex;
+    align-items: center; /* Vertically aligns button and step name */
+    margin-right: 10px; /* Adjust spacing as needed */
+  }
+  
+  .connected.flex-row:last-child {
+    margin-right: 0; /* Removes margin from last step */
+  }
+  
+  .btn-circle {
+    border-radius: 50%;
+    padding: 10px 15px; /* Adjust padding as needed */
+  }
+  
+  .step-name {
+    margin-left: 5px; /* Adjust spacing as needed */
+  }
+  
+  .connector {
+    display: inline-block;
+    height: 2px; /* Adjust line thickness */
+    width: 100%; /* Stretches to fill space between buttons */
+    background-color: #cccccc; /* Adjust line color */
+  }
+  
+  .connector-line {
+    display: block;
+    height: 100%; /* Ensures line fills entire height of connector */
+    background-color: inherit; /* Inherits color from connector */
+  }
